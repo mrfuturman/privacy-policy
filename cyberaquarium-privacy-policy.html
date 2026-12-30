@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberAquarium — Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1c1c1e;
+      --muted: #636366;
+      --card: #f2f2f7;
+      --accent: #0099b8;
+      --green: #1e8e3e;
+      --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1aa;
+        --card: #141418;
+        --accent: #52d8f0;
+        --green: #34c759;
+        --border: #27272c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 18px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; letter-spacing: -0.02em; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--green) 14%, transparent);
+      color: var(--green);
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CyberAquarium Privacy Policy</h1>
+      <span class="badge">Data Not Collected</span>
+      <p class="meta">Effective Date: 2026-12-29 · Applies to CyberAquarium for iOS (<code>com.cyx.cyberaquarium</code>)</p>
+    </header>
+
+    <div class="card">
+      <strong>Summary:</strong> CyberAquarium is a 100% offline, one-time-purchase 3D desktop aquarium. We do not collect, store, transmit, sell, or share any personal data, camera images, face data, usage analytics, or crash reports.
+    </div>
+
+    <h2>1. Data Collection</h2>
+    <p>CyberAquarium collects <strong>zero</strong> personal data, matching Apple App Store's <strong>Data Not Collected</strong> privacy label. There are no user accounts, no cloud servers, no advertising networks, and no third-party analytics or tracking SDKs.</p>
+
+    <h2>2. TrueDepth Camera / Face Data Disclosure (ARKit)</h2>
+    <p>When you use <strong>Naked-Eye 3D Parallax</strong> mode and grant Camera permission, CyberAquarium uses Apple's <code>ARFaceTrackingConfiguration</code> (TrueDepth API) strictly on-device in real time:</p>
+    <ul>
+      <li><strong>Purpose:</strong> Reads only the viewer's relative 3D eye coordinates (X/Y/Z) in front of the screen to compute off-axis perspective projection for natural 3D window depth.</li>
+      <li><strong>No Recording or Storage:</strong> CyberAquarium <strong>never</strong> captures, records, caches, or persists camera frames, face photographs, face meshes, or biometric identifiers. Coordinates exist transiently in volatile memory and are discarded immediately after each frame renders.</li>
+      <li><strong>No Transmission or Sharing:</strong> Face tracking data never leaves your device and is never shared with any third party.</li>
+      <li><strong>Graceful Fallback:</strong> Tracking stops immediately when switching modes or leaving the app. If camera access is denied or unsupported on your device, CyberAquarium smoothly falls back to CoreMotion gyroscope parallax with full access to all features.</li>
+    </ul>
+
+    <h2>3. Local Audio Import &amp; On-Device Storage</h2>
+    <ul>
+      <li><strong>Custom Music Import:</strong> When you voluntarily import an audio file via the Files picker or extract an audio track from a video via the system Photo Picker, CyberAquarium accesses only the single item you explicitly choose and stores the local copy inside the app's private sandbox for offline playback.</li>
+      <li><strong>Local Preferences:</strong> Species preferences, fish scale settings, sleep timer choices, and progression state are stored locally via <code>UserDefaults</code> and deleted automatically if you uninstall the app.</li>
+    </ul>
+
+    <h2>4. Contact &amp; Support</h2>
+    <p>If you have questions about this Privacy Policy or need support, please email <a href="mailto:tansulab@gmail.com">tansulab@gmail.com</a> or use the support link on the CyberAquarium App Store page.</p>
+
+    <hr>
+
+    <header>
+      <h1>赛博鱼缸（CyberAquarium）隐私政策</h1>
+      <span class="badge">不收集任何数据</span>
+      <p class="meta">生效日期：2026-12-29 · 适用于赛博鱼缸 iOS 版（<code>com.cyx.cyberaquarium</code>）</p>
+    </header>
+
+    <div class="card">
+      <strong>摘要：</strong>赛博鱼缸是一款 100% 离线运行的一次性买断制 3D 桌面水草鱼缸。我们不收集、不存储、不上传、不出售也不共享任何个人数据、摄像头画面、面部数据、使用统计或崩溃日志。
+    </div>
+
+    <h2>1. 数据收集声明</h2>
+    <p>赛博鱼缸<strong>不收集任何个人数据</strong>，与 App Store 隐私营养标签「不收集数据（Data Not Collected）」完全一致。本应用无账号体系、无云端上传、无广告，且不包含任何第三方统计或追踪 SDK。</p>
+
+    <h2>2. 原深感摄像头（TrueDepth API / ARKit）数据专项声明</h2>
+    <p>当您开启「裸眼 3D 视差模式」并授予相机权限时，本应用仅在设备本地实时调用 Apple <code>ARFaceTrackingConfiguration</code>：</p>
+    <ul>
+      <li><strong>用途：</strong>仅在设备运行内存中读取观看者双眼相对屏幕的三维坐标（X/Y/Z），用于计算离轴透视投影，呈现真实立体景深。</li>
+      <li><strong>绝不录制与存储：</strong>绝不拍摄、录制、缓存或持久化存储任何摄像头画面、人脸照片、面部网格或生物特征；每帧坐标渲染后立即丢弃。</li>
+      <li><strong>绝不上传与共享：</strong>所有计算完全在您的设备本地完成，绝不向外部传输，也绝不与任何第三方共享。</li>
+      <li><strong>平滑降级：</strong>切换模式或退出应用即立即释放追踪会话；若拒绝相机权限或机型不支持原深感，应用自动平滑降级为陀螺仪体感视差，核心功能不受影响。</li>
+    </ul>
+
+    <h2>3. 本地音乐导入与本机存储</h2>
+    <ul>
+      <li><strong>自定义音乐导入：</strong>仅当您主动通过系统文件选择器或系统相册选择器挑选文件时，应用才读取您明确选中的单个音频或视频音轨，并保存在本机应用沙盒中供离线播放。</li>
+      <li><strong>本地偏好设置：</strong>鱼种偏好、体型比例、定时设置与轻养成进度仅通过 <code>UserDefaults</code> 保存在本机沙盒中，卸载应用即彻底清除。</li>
+    </ul>
+
+    <h2>4. 联系与支持</h2>
+    <p>如对本隐私政策有任何疑问或需要技术支持，请发邮件至 <a href="mailto:tansulab@gmail.com">tansulab@gmail.com</a>。</p>
+  </main>
+</body>
+</html>
